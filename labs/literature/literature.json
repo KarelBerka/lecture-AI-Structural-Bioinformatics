@@ -1,0 +1,1117 @@
+[
+ {
+  "id": "jumper2021",
+  "authorsShort": "Jumper J, Evans R, Pritzel A, et al.",
+  "title": "Highly accurate protein structure prediction with AlphaFold",
+  "venue": "Nature",
+  "year": 2021,
+  "volume": "596",
+  "pages": "583-589",
+  "doi": "10.1038/s41586-021-03819-2",
+  "openAccess": true,
+  "verifiedVia": "PubMed PMID 34265844; free full text in PMC8371605",
+  "note": "34 authors; Nature 596(7873).",
+  "corrections": "draft is correct in all fields (journal, year, volume 596, pages 583-589, title wording)",
+  "topic": "Structure prediction",
+  "weeks7": [
+   1,
+   2,
+   7
+  ]
+ },
+ {
+  "id": "abramson2024",
+  "authorsShort": "Abramson J, Adler J, Dunger J, et al.",
+  "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+  "venue": "Nature",
+  "year": 2024,
+  "volume": "630",
+  "pages": "493-500",
+  "doi": "10.1038/s41586-024-07487-w",
+  "openAccess": true,
+  "verifiedVia": "PubMed PMID 38718835; free full text in PMC11168924",
+  "note": "48 authors; Nature 630(8016), 8 May 2024. AlphaFold 3.",
+  "corrections": "draft is correct in all fields (journal, year, volume 630, pages 493-500, title wording)",
+  "topic": "Structure prediction",
+  "weeks7": [
+   2,
+   7
+  ]
+ },
+ {
+  "id": "lin2023",
+  "authorsShort": "Lin Z, Akin H, Rao R, et al.",
+  "title": "Evolutionary-scale prediction of atomic-level protein structure with a language model",
+  "venue": "Science",
+  "year": 2023,
+  "volume": "379",
+  "pages": "1123-1130",
+  "doi": "10.1126/science.ade2574",
+  "openAccess": true,
+  "verifiedVia": "PubMed PMID 36927031 (Science 379(6637):1123-1130, 17 Mar 2023); bioRxiv record 10.1101/2022.07.20.500902 lists 10.1126/science.ade2574 as its published version, confirming the DOI",
+  "note": "ESMFold / ESM-2 paper, 15 authors. No PMC record and the Science article itself is not open access, but the bioRxiv preprint (10.1101/2022.07.20.500902, posted 21 July 2022, CC BY-NC-ND) is freely readable, which is why openAccess is true. The preprint carries a different title ('Language models of protein sequences at the scale of evolution enable accurate structure prediction') - cite the Science title above.",
+  "corrections": "draft is correct in all fields (journal, year 2023, volume 379, pages 1123-1130, title wording)",
+  "topic": "Structure prediction",
+  "weeks7": [
+   2,
+   3,
+   7
+  ]
+ },
+ {
+  "id": "baek2021",
+  "authorsShort": "Baek M, DiMaio F, Anishchenko I, et al.",
+  "title": "Accurate prediction of protein structures and interactions using a three-track neural network",
+  "venue": "Science",
+  "year": 2021,
+  "volume": "373",
+  "pages": "871-876",
+  "doi": "10.1126/science.abj8754",
+  "openAccess": true,
+  "verifiedVia": "PubMed PMID 34282049; free full text in PMC7612213",
+  "note": "32 authors; Science 373(6557). The RoseTTAFold paper.",
+  "corrections": "draft is correct in all fields (journal, year, volume 373, pages 871-876, title wording)",
+  "topic": "Structure prediction",
+  "weeks7": [
+   2
+  ]
+ },
+ {
+  "id": "mirdita2022",
+  "authorsShort": "Mirdita M, Schütze K, Moriwaki Y, et al.",
+  "title": "ColabFold: making protein folding accessible to all",
+  "venue": "Nature Methods",
+  "year": 2022,
+  "volume": "19",
+  "pages": "679-682",
+  "doi": "10.1038/s41592-022-01488-1",
+  "openAccess": true,
+  "verifiedVia": "PubMed PMID 35637307; free full text in PMC9184281",
+  "note": "6 authors; Nature Methods 19(6).",
+  "corrections": "draft is correct in all fields",
+  "topic": "Structure prediction",
+  "weeks7": [
+   2,
+   4,
+   7
+  ]
+ },
+ {
+  "id": "evans2022",
+  "authorsShort": "Evans R, O'Neill M, Pritzel A, et al.",
+  "title": "Protein complex prediction with AlphaFold-Multimer",
+  "venue": "bioRxiv",
+  "year": 2022,
+  "volume": null,
+  "pages": null,
+  "doi": "10.1101/2021.10.04.463034",
+  "openAccess": true,
+  "verifiedVia": "bioRxiv API record for 10.1101/2021.10.04.463034 (get_preprint plus the version list at api.biorxiv.org/details/biorxiv/10.1101/2021.10.04.463034)",
+  "note": "22 authors. Preprint only — NOT peer reviewed and never formally published: bioRxiv reports published_doi = NA for both versions. Two versions exist: v1 posted 4 October 2021 and v2 posted 10 March 2022; both share the DOI 10.1101/2021.10.04.463034. The 2022 date in the draft corresponds to v2, so cite it as 'bioRxiv, v2, 10 March 2022'. Freely readable at https://www.biorxiv.org/content/10.1101/2021.10.04.463034v2. Do not attach a journal name to this reference.",
+  "corrections": "the draft is right that this is a bioRxiv preprint and that a 2022 version exists, but it was incomplete and slightly misleading: no DOI was given, and 'bioRxiv 2022' hides the fact that the original posting was 4 October 2021 (v1) with v2 on 10 March 2022. Added the DOI 10.1101/2021.10.04.463034 and the version/date. Confirmed there is no journal version — it remains a preprint, so do not cite it as a published paper",
+  "topic": "Structure prediction",
+  "weeks7": [
+   2
+  ]
+ },
+ {
+  "id": "varadi2024",
+  "authorsShort": "Varadi M, Bertoni D, Magana P, et al.",
+  "title": "AlphaFold Protein Structure Database in 2024: providing structure coverage for over 214 million protein sequences",
+  "venue": "Nucleic Acids Research",
+  "year": 2024,
+  "volume": "52",
+  "pages": "D368-D375",
+  "doi": "10.1093/nar/gkad1011",
+  "openAccess": true,
+  "verifiedVia": "PubMed PMID 37933859; free full text in PMC10767828",
+  "note": "23 authors; Nucleic Acids Research 52(D1), the 2024 database issue (published online 6 Nov 2023, issue dated 5 Jan 2024). Do not confuse this with the first AlphaFold DB paper (Varadi et al., Nucleic Acids Research 2022;50(D1):D439-D444) - the volume and the D-page range change with each annual database issue.",
+  "corrections": "year (2024), volume (52) and pages (D368-D375) in the draft are correct, but the draft title was truncated: the published title includes the subtitle, 'AlphaFold Protein Structure Database in 2024: providing structure coverage for over 214 million protein sequences'",
+  "topic": "Databases",
+  "weeks7": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "morcos2011",
+  "authorsShort": "Morcos F, Pagnani A, Lunt B, et al.",
+  "title": "Direct-coupling analysis of residue coevolution captures native contacts across many protein families",
+  "venue": "Proceedings of the National Academy of Sciences of the United States of America",
+  "year": 2011,
+  "volume": "108",
+  "pages": "E1293-E1301",
+  "doi": "10.1073/pnas.1111471108",
+  "openAccess": true,
+  "verifiedVia": "PubMed PMID 22106262; free full text in PMC3241805",
+  "note": "10 authors; PNAS 108(49). PubMed abbreviates the page range as E1293-301, expanded here to E1293-E1301.",
+  "corrections": "year, volume 108 and pages E1293-E1301 are correct. One change: the venue is given under its full name, Proceedings of the National Academy of Sciences of the United States of America, rather than the draft's abbreviation 'PNAS'",
+  "topic": "Coevolution",
+  "weeks7": [
+   2
+  ]
+ },
+ {
+  "id": "kryshtafovych2021",
+  "authorsShort": "Kryshtafovych A, Schwede T, Topf M, et al.",
+  "title": "Critical assessment of methods of protein structure prediction (CASP)-Round XIV",
+  "venue": "Proteins: Structure, Function, and Bioinformatics",
+  "year": 2021,
+  "volume": "89",
+  "pages": "1607-1617",
+  "doi": "10.1002/prot.26237",
+  "openAccess": true,
+  "verifiedVia": "PubMed PMID 34533838; free full text in PMC8726744",
+  "note": "5 authors; Proteins 89(12). PubMed indexes the journal under the short title 'Proteins'.",
+  "corrections": "year, volume and pages are correct. Two small fixes: the title is punctuated '(CASP)-Round XIV' in the published article, not '(CASP) - Round XIV' as drafted; and the venue is given here under its full name, Proteins: Structure, Function, and Bioinformatics, rather than the short form 'Proteins'",
+  "topic": "Benchmarking",
+  "weeks7": [
+   2,
+   7
+  ]
+ },
+ {
+  "id": "williams2018",
+  "authorsShort": "Williams CJ, Headd JJ, Moriarty NW, et al.",
+  "title": "MolProbity: More and better reference data for improved all-atom structure validation",
+  "venue": "Protein Science",
+  "year": 2018,
+  "volume": "27",
+  "pages": "293-315",
+  "doi": "10.1002/pro.3330",
+  "openAccess": true,
+  "verifiedVia": "PubMed PMID 29067766; free full text in PMC5734394",
+  "note": "18 authors; Protein Science 27(1), the January 2018 issue (published online ahead of issue in late 2017). PubMed indexes the journal as 'Protein science : a publication of the Protein Society'; the full journal name is given here.",
+  "corrections": "draft is correct in all fields (journal, year 2018, volume 27, pages 293-315, title wording including the capitalised 'More' after the colon, which is how the article is titled)",
+  "topic": "Validation",
+  "weeks7": [
+   2
+  ]
+ },
+ {
+  "id": "zhang2005",
+  "authorsShort": "Zhang Y, Skolnick J",
+  "title": "TM-align: a protein structure alignment algorithm based on the TM-score",
+  "venue": "Nucleic Acids Research",
+  "year": 2005,
+  "volume": "33",
+  "pages": "2302-2309",
+  "doi": "10.1093/nar/gki524",
+  "openAccess": true,
+  "verifiedVia": "PubMed PMID 15849316; free full text in PMC1084323",
+  "note": "2 authors, so the full list is given. Nucleic Acids Research 33(7); PubMed abbreviates the page range as 2302-9, expanded here to 2302-2309. This is the TM-align structural alignment paper and it is the right one: it must not be conflated with the companion TM-score paper, Zhang Y, Skolnick J, 'Scoring function for automated assessment of protein structure template quality', Proteins 2004;57(4):702-710, which is a different journal, year, volume and page range.",
+  "corrections": "draft is correct in all fields (journal Nucleic Acids Research, year 2005, volume 33, pages 2302-2309, title wording)",
+  "topic": "Validation",
+  "weeks7": [
+   2
+  ]
+ },
+ {
+  "id": "zhang2004",
+  "authorsShort": "Zhang Y, Skolnick J",
+  "title": "Scoring function for automated assessment of protein structure template quality",
+  "venue": "Proteins: Structure, Function, and Bioinformatics",
+  "year": 2004,
+  "volume": "57",
+  "pages": "702-710",
+  "doi": "10.1002/prot.20264",
+  "openAccess": false,
+  "verifiedVia": "PubMed PMID 15476259 (Proteins 57(4):702-10, Dec 2004); Unpaywall reports is_oa false (oa_status closed, no free location)",
+  "note": "This is the TM-score paper: Zhang Y, Skolnick J, Proteins 2004;57(4):702-710, doi 10.1002/prot.20264. It introduces the template modeling score (TM-score) as a size-independent measure of structural/model quality. It is NOT the TM-align paper, which is a separate 2005 publication by the same two authors: 'TM-align: a protein structure alignment algorithm based on the TM-score', Nucleic Acids Research 2005;33(7):2302-2309, doi 10.1093/nar/gki524, PMID 15849316, free in PMC1084323. Both were confirmed as distinct PubMed records here. Rule of thumb for the reading list: cite the 2004 Proteins paper for the TM-score metric, and the 2005 Nucleic Acids Research paper for the TM-align structural alignment program. The two are routinely conflated. PubMed indexes the journal under the short title 'Proteins'; the full name has been 'Proteins: Structure, Function, and Bioinformatics' since volume 54 (2004), so it applies to volume 57.",
+  "corrections": "draft is correct in all fields (authors, title wording, year 2004, volume 57, pages 702-710) and it correctly points at the TM-score paper rather than TM-align. Only the venue has been expanded from 'Proteins' to the full journal name",
+  "topic": "Validation",
+  "weeks7": [
+   2
+  ]
+ },
+ {
+  "id": "ruff2021",
+  "authorsShort": "Ruff KM, Pappu RV",
+  "title": "AlphaFold and implications for intrinsically disordered proteins",
+  "venue": "Journal of Molecular Biology",
+  "year": 2021,
+  "volume": "433",
+  "pages": "167208",
+  "doi": "10.1016/j.jmb.2021.167208",
+  "openAccess": true,
+  "verifiedVia": "PubMed PMID 34418423; open access confirmed via Unpaywall (publisher CC-BY-NC-ND PDF at sciencedirect.com)",
+  "note": "Journal of Molecular Biology 433(20); 167208 is an article number, not a page range. No PMC record, but the publisher version is free to read.",
+  "corrections": "draft is correct in all fields (both authors named, journal, year, volume 433, article number 167208)",
+  "topic": "Disorder",
+  "weeks7": [
+   2
+  ]
+ },
+ {
+  "id": "rives2021",
+  "authorsShort": "Rives A, Meier J, Sercu T, et al.",
+  "title": "Biological structure and function emerge from scaling unsupervised learning to 250 million protein sequences",
+  "venue": "Proceedings of the National Academy of Sciences of the United States of America",
+  "year": 2021,
+  "volume": "118",
+  "pages": "e2016239118",
+  "doi": "10.1073/pnas.2016239118",
+  "openAccess": true,
+  "verifiedVia": "PubMed PMID 33876751; free full text in PMC8053943",
+  "note": "11 authors; PNAS 118(15), 13 April 2021. e2016239118 is an article number, not a page range. The ESM-1b paper.",
+  "corrections": "draft is correct in all fields (year, volume 118, article number e2016239118, title wording). The venue is written out in full here as Proceedings of the National Academy of Sciences of the United States of America rather than the draft's abbreviation 'PNAS'",
+  "topic": "Protein language models",
+  "weeks7": [
+   3
+  ]
+ },
+ {
+  "id": "rao2021",
+  "authorsShort": "Rao R, Meier J, Sercu T, et al.",
+  "title": "Transformer protein language models are unsupervised structure learners",
+  "venue": "ICLR 2021",
+  "year": 2021,
+  "volume": null,
+  "pages": null,
+  "doi": null,
+  "openAccess": true,
+  "verifiedVia": "OpenReview camera-ready PDF fetched (openreview.net/pdf?id=fylclEqgvgd), first page states 'Published as a conference paper at ICLR 2021'; bioRxiv MCP record for 10.1101/2020.12.15.422761 confirms title and authors",
+  "note": "5 authors (Rao R, Meier J, Sercu T, Ovchinnikov S, Rives A). ICLR proceedings are not paginated, so volume and pages are null. No publisher DOI: ICLR/OpenReview does not mint DOIs. The preprint version is bioRxiv 10.1101/2020.12.15.422761 (posted 15 Dec 2020, CC BY-NC-ND) - note this is a bioRxiv preprint, not an arXiv one, so there is no arXiv identifier for this paper. Free to read at OpenReview and bioRxiv.",
+  "corrections": "draft is correct: title wording, authors and venue (ICLR 2021) all check out",
+  "topic": "Protein language models",
+  "weeks7": [
+   3
+  ]
+ },
+ {
+  "id": "meier2021",
+  "authorsShort": "Meier J, Rao R, Verkuil R, et al.",
+  "title": "Language models enable zero-shot prediction of the effects of mutations on protein function",
+  "venue": "NeurIPS 2021",
+  "year": 2021,
+  "volume": "34",
+  "pages": "29287-29303",
+  "doi": null,
+  "openAccess": true,
+  "verifiedVia": "NeurIPS 2021 proceedings page at proceedings.neurips.cc (paper hash f51338d736f95dd42427296047067694), which gives the author list and Advances in Neural Information Processing Systems 34, pages 29287-29303; bioRxiv record 10.1101/2021.07.09.450648 fetched and confirms title and authors",
+  "note": "The ESM-1v paper. 6 authors: Meier J, Rao R, Verkuil R, Liu J, Sercu T, Rives A. Conference paper in Advances in Neural Information Processing Systems 34 (NeurIPS 2021, 35th conference); the camera-ready PDF is freely available from the NeurIPS proceedings site, which is why openAccess is true. The NeurIPS proceedings assign no DOI, so doi is null. Preprint identifier: bioRxiv 10.1101/2021.07.09.450648 (v2 posted 17 Nov 2021, CC-BY-NC-ND); there is no arXiv version. ACM Digital Library lists it under the placeholder identifier 10.5555/3540261.3542504, which is an ACM internal number and not a registered DOI, so it has not been used here. Volume 34 and the page range come from the proceedings volume and are reported for completeness even though conference papers often carry neither.",
+  "corrections": "draft is correct as far as it goes: the venue (NeurIPS 2021) and volume 34 are right. It was incomplete: pages 29287-29303 have been added, and the author list expanded to three names plus et al. No DOI exists for this record",
+  "topic": "Protein language models",
+  "weeks7": [
+   3
+  ]
+ },
+ {
+  "id": "hayes2025",
+  "authorsShort": "Hayes T, Rao R, Akin H, et al.",
+  "title": "Simulating 500 million years of evolution with a language model",
+  "venue": "Science",
+  "year": 2025,
+  "volume": "387",
+  "pages": "850-858",
+  "doi": "10.1126/science.ads0018",
+  "openAccess": true,
+  "verifiedVia": "PubMed PMID 39818825 (Science 387(6736):850-858, 16 Jan 2025); bioRxiv record 10.1101/2024.07.01.600583 confirms this DOI as its published version",
+  "note": "ESM-3 paper, 25 authors. First posted as bioRxiv preprint 10.1101/2024.07.01.600583 (2 July 2024); the journal version is Science 2025. The Science article itself is paywalled (Unpaywall: is_oa false), but the bioRxiv preprint is freely readable, which is why openAccess is true. Cite the journal version, not the 2024 preprint.",
+  "corrections": "journal (Science) and year (2025) in the draft are correct, but the draft was incomplete: it gave no volume or pages. The published version is volume 387, pages 850-858 (issue 6736). Do not cite the 2024 bioRxiv preprint or a 2024 year for this record",
+  "topic": "Protein language models",
+  "weeks7": [
+   3,
+   7
+  ]
+ },
+ {
+  "id": "vig2021",
+  "authorsShort": "Vig J, Madani A, Varshney LR, et al.",
+  "title": "BERTology meets biology: interpreting attention in protein language models",
+  "venue": "ICLR 2021",
+  "year": 2021,
+  "volume": null,
+  "pages": null,
+  "doi": null,
+  "openAccess": true,
+  "verifiedVia": "ICLR 2021 poster page iclr.cc/virtual/2021/poster/3057 and dblp record conf/iclr/VigMVXSR21, both giving venue ICLR 2021; arXiv abstract page arxiv.org/abs/2006.15222 fetched and its journal-reference line reads 'To appear in ICLR 2021'",
+  "note": "arXiv:2006.15222 (v1 26 June 2020, v3 28 March 2021). 6 authors: Vig J, Madani A, Varshney LR, Xiong C, Socher R, Rajani NF. ICLR conference papers carry no publisher DOI, so doi is null; if a resolvable identifier is needed, arXiv itself registers 10.48550/arXiv.2006.15222 for the preprint. Free versions on arXiv and OpenReview (forum id YWtLZvLmud7).",
+  "corrections": "draft is correct: this is an ICLR 2021 paper. Added the arXiv identifier, since the draft gave no locator at all, and confirmed there is no journal or DOI to cite",
+  "topic": "Protein language models",
+  "weeks7": [
+   3
+  ]
+ },
+ {
+  "id": "vaswani2017",
+  "authorsShort": "Vaswani A, Shazeer N, Parmar N, et al.",
+  "title": "Attention is all you need",
+  "venue": "NeurIPS 2017",
+  "year": 2017,
+  "volume": null,
+  "pages": null,
+  "doi": null,
+  "openAccess": true,
+  "verifiedVia": "official proceedings page papers.nips.cc/paper_files/paper/2017/hash/3f5ee243547dee91fbd053c1c4a845aa-Abstract.html ('Advances in Neural Information Processing Systems 30 (NIPS 2017)'); arXiv abstract page arxiv.org/abs/1706.03762 fetched for the author list",
+  "note": "8 authors (Vaswani A, Shazeer N, Parmar N, Uszkoreit J, Jones L, Gomez AN, Kaiser L, Polosukhin I). arXiv:1706.03762 (v1 12 June 2017). No publisher DOI - only the arXiv DOI 10.48550/arXiv.1706.03762, which is an arXiv-minted identifier rather than a proceedings DOI, so doi is null here. The official proceedings page gives no page numbers; the printed Curran volume pagination sometimes cited for this paper was not verified. Free PDF at papers.nips.cc and arXiv. The publisher's own capitalisation is 'Attention is All you Need'; rendered in sentence case above.",
+  "corrections": "draft is correct. Two points of pedantry worth knowing: the conference was still officially called NIPS in 2017 (renamed NeurIPS in 2018), so the official proceedings title is 'Advances in Neural Information Processing Systems 30 (NIPS 2017)' - 'NeurIPS 2017' is the retrospective form used here per house style; and the draft's '30' is that proceedings volume number, not a journal volume, so it has been dropped from the volume field",
+  "topic": "ML foundations",
+  "weeks7": [
+   3
+  ]
+ },
+ {
+  "id": "watson2023",
+  "authorsShort": "Watson JL, Juergens D, Bennett NR, et al.",
+  "title": "De novo design of protein structure and function with RFdiffusion",
+  "venue": "Nature",
+  "year": 2023,
+  "volume": "620",
+  "pages": "1089-1100",
+  "doi": "10.1038/s41586-023-06415-8",
+  "openAccess": true,
+  "verifiedVia": "PubMed PMID 37433327; free full text in PMC10468394",
+  "note": "28 authors; Nature 620(7976).",
+  "corrections": "draft is correct in all fields (journal, year, volume 620, pages 1089-1100, title wording)",
+  "topic": "Generative design",
+  "weeks7": [
+   4,
+   7
+  ]
+ },
+ {
+  "id": "dauparas2022",
+  "authorsShort": "Dauparas J, Anishchenko I, Bennett N, et al.",
+  "title": "Robust deep learning-based protein sequence design using ProteinMPNN",
+  "venue": "Science",
+  "year": 2022,
+  "volume": "378",
+  "pages": "49-56",
+  "doi": "10.1126/science.add2187",
+  "openAccess": true,
+  "verifiedVia": "PubMed PMID 36108050; free full text in PMC9997061",
+  "note": "22 authors; Science 378(6615).",
+  "corrections": "draft is correct in all fields",
+  "topic": "Generative design",
+  "weeks7": [
+   4,
+   7
+  ]
+ },
+ {
+  "id": "ho2020",
+  "authorsShort": "Ho J, Jain A, Abbeel P",
+  "title": "Denoising diffusion probabilistic models",
+  "venue": "NeurIPS 2020",
+  "year": 2020,
+  "volume": "33",
+  "pages": "6840-6851",
+  "doi": null,
+  "openAccess": true,
+  "verifiedVia": "official proceedings page proceedings.neurips.cc / papers.nips.cc paper 4c5bcfec8584af0d967f1ab10179ca4b (Advances in Neural Information Processing Systems 33, NeurIPS 2020, pages 6840-6851)",
+  "note": "arXiv:2006.11239. 3 authors, so the full list is given; the NeurIPS metadata spells the second author 'Ajay N. Jain' while the paper and arXiv give 'Ajay Jain' — 'Jain A' is correct either way. Full venue string: Advances in Neural Information Processing Systems 33 (NeurIPS 2020). NeurIPS proceedings papers have no DOI, so doi is null; arXiv registers 10.48550/arXiv.2006.11239 for the preprint if a resolvable identifier is wanted. Proceedings PDF and arXiv version both free.",
+  "corrections": "the draft's venue and volume are correct (NeurIPS 2020, volume 33) but it was incomplete: the page range in the proceedings is 6840-6851, which the draft omitted, and it gave no arXiv identifier. No DOI exists for this paper — do not add one",
+  "topic": "Generative design",
+  "weeks7": [
+   4
+  ]
+ },
+ {
+  "id": "kingma2014",
+  "authorsShort": "Kingma DP, Welling M",
+  "title": "Auto-encoding variational Bayes",
+  "venue": "ICLR 2014",
+  "year": 2014,
+  "volume": null,
+  "pages": null,
+  "doi": null,
+  "openAccess": true,
+  "verifiedVia": "arXiv abstract page arxiv.org/abs/1312.6114 fetched (title, both authors); ICLR 2024 Test of Time award page iclr.cc/virtual/2024/test-of-time/21444 fetched, which confirms this Kingma/Welling paper as the ICLR 2014 paper being honoured",
+  "note": "2 authors, so the full list is given. arXiv:1312.6114 (v1 posted December 2013); presented at ICLR 2014, Banff, 14-16 April 2014, hence the 2014 year. ICLR 2014 predates OpenReview proceedings and has no paginated volume, so volume and pages are null, and there is no publisher DOI (only the arXiv DOI 10.48550/arXiv.1312.6114). Free PDF on arXiv. The VAE paper. Publisher capitalisation is 'Auto-Encoding Variational Bayes'; sentence case above keeps 'Bayes' capitalised as a proper name.",
+  "corrections": "draft is correct (both authors, title wording, venue ICLR 2014). Be aware the arXiv preprint is dated 2013 - cite the conference year 2014, as the draft does",
+  "topic": "Generative design",
+  "weeks7": [
+   4
+  ]
+ },
+ {
+  "id": "trott2010",
+  "authorsShort": "Trott O, Olson AJ",
+  "title": "AutoDock Vina: improving the speed and accuracy of docking with a new scoring function, efficient optimization, and multithreading",
+  "venue": "Journal of Computational Chemistry",
+  "year": 2010,
+  "volume": "31",
+  "pages": "455-461",
+  "doi": "10.1002/jcc.21334",
+  "openAccess": true,
+  "verifiedVia": "PubMed PMID 19499576; free full text in PMC3041641",
+  "note": "2 authors, so the full list is given. J Comput Chem 31(2); PubMed abbreviates the page range as 455-61, expanded here to 455-461. This is the original AutoDock Vina paper; the later Vina 1.2.0 paper (Eberhardt et al. 2021) is in Journal of Chemical Information and Modeling, a different journal.",
+  "corrections": "draft is correct in all fields, including the journal: Journal of Computational Chemistry 2010;31:455-461",
+  "topic": "Docking",
+  "weeks7": [
+   5
+  ]
+ },
+ {
+  "id": "eberhardt2021",
+  "authorsShort": "Eberhardt J, Santos-Martins D, Tillack AF, et al.",
+  "title": "AutoDock Vina 1.2.0: new docking methods, expanded force field, and Python bindings",
+  "venue": "Journal of Chemical Information and Modeling",
+  "year": 2021,
+  "volume": "61",
+  "pages": "3891-3898",
+  "doi": "10.1021/acs.jcim.1c00203",
+  "openAccess": true,
+  "verifiedVia": "PubMed PMID 34278794; free full text in PMC10683950",
+  "note": "4 authors (Eberhardt J, Santos-Martins D, Tillack AF, Forli S); J Chem Inf Model 61(8). The journal is confirmed as Journal of Chemical Information and Modeling — the ACS DOI prefix 10.1021/acs.jcim and the PubMed journal title both agree. It is NOT Journal of Computational Chemistry (that journal published the earlier AutoDock 4 paper, Morris et al. 2009).",
+  "corrections": "draft is correct in all fields, including the journal: Journal of Chemical Information and Modeling 2021;61:3891-3898",
+  "topic": "Docking",
+  "weeks7": [
+   5
+  ]
+ },
+ {
+  "id": "corso2023",
+  "authorsShort": "Corso G, Stärk H, Jing B, et al.",
+  "title": "DiffDock: Diffusion steps, twists, and turns for molecular docking",
+  "venue": "ICLR 2023",
+  "year": 2023,
+  "volume": null,
+  "pages": null,
+  "doi": null,
+  "openAccess": true,
+  "verifiedVia": "ICLR 2023 poster page iclr.cc/virtual/2023/poster/11750 (title, authors, venue ICLR 2023) and the arXiv abstract page for 2210.01776 (v1 4 October 2022, v2 11 February 2023)",
+  "note": "arXiv:2210.01776. 5 authors: Corso G, Stärk H, Jing B, Barzilay R, Jaakkola T. ICLR conference papers carry no publisher DOI, so doi is null; arXiv registers 10.48550/arXiv.2210.01776 for the preprint. Note the second author's surname takes an umlaut: Stärk. The Zenodo DOI that circulates for DiffDock (record 7778651) is for the software release, not the paper — do not use it as the paper's DOI.",
+  "corrections": "draft is correct: ICLR 2023, title wording as given. Added the arXiv identifier and the umlaut in Stärk; confirmed no DOI exists for the proceedings version",
+  "topic": "Docking",
+  "weeks7": [
+   5
+  ]
+ },
+ {
+  "id": "stark2022",
+  "authorsShort": "Stärk H, Ganea O, Pattanaik L, et al.",
+  "title": "EquiBind: geometric deep learning for drug binding structure prediction",
+  "venue": "ICML 2022",
+  "year": 2022,
+  "volume": "162",
+  "pages": "20503-20521",
+  "doi": null,
+  "openAccess": true,
+  "verifiedVia": "official PMLR proceedings page proceedings.mlr.press/v162/stark22b.html fetched (Proceedings of the 39th International Conference on Machine Learning, PMLR volume 162, pages 20503-20521, 2022, with BibTeX); arXiv:2202.05146 confirmed as the preprint",
+  "note": "5 authors (Stärk H, Ganea O, Pattanaik L, Barzilay R, Jaakkola T). Unlike NeurIPS/ICLR, PMLR does paginate, so the official proceedings volume (PMLR 162) and pages (20503-20521) are given rather than null. PMLR mints no DOI, so doi is null; the preprint is arXiv:2202.05146. Free PDF at proceedings.mlr.press and arXiv.",
+  "corrections": "venue (ICML 2022) and title wording are correct, but the first author's surname is Stärk, not 'Stark' as drafted - the umlaut is part of the name. The draft also gave no volume or pages; the official record is PMLR volume 162, pages 20503-20521",
+  "topic": "Docking",
+  "weeks7": [
+   5
+  ]
+ },
+ {
+  "id": "krivak2018",
+  "authorsShort": "Krivák R, Hoksza D",
+  "title": "P2Rank: machine learning based tool for rapid and accurate prediction of ligand binding sites from protein structure",
+  "venue": "Journal of Cheminformatics",
+  "year": 2018,
+  "volume": "10",
+  "pages": "39",
+  "doi": "10.1186/s13321-018-0285-8",
+  "openAccess": true,
+  "verifiedVia": "PubMed PMID 30109435; free full text in PMC6091426",
+  "note": "2 authors, so the full list is given. Journal of Cheminformatics 10(1); 39 is the article number, not a page range.",
+  "corrections": "journal, year, volume 10, article number 39 and title wording are all correct. One fix: the first author's surname carries a diacritic and is Krivák, not 'Krivak' as drafted",
+  "topic": "Pockets",
+  "weeks7": [
+   5
+  ]
+ },
+ {
+  "id": "leguilloux2009",
+  "authorsShort": "Le Guilloux V, Schmidtke P, Tuffery P",
+  "title": "Fpocket: an open source platform for ligand pocket detection",
+  "venue": "BMC Bioinformatics",
+  "year": 2009,
+  "volume": "10",
+  "pages": "168",
+  "doi": "10.1186/1471-2105-10-168",
+  "openAccess": true,
+  "verifiedVia": "PubMed PMID 19486540; free full text in PMC2700099",
+  "note": "3 authors, so the full list is given. 168 is the article number.",
+  "corrections": "draft is correct in all fields",
+  "topic": "Pockets",
+  "weeks7": [
+   5
+  ]
+ },
+ {
+  "id": "rogers2010",
+  "authorsShort": "Rogers D, Hahn M",
+  "title": "Extended-connectivity fingerprints",
+  "venue": "Journal of Chemical Information and Modeling",
+  "year": 2010,
+  "volume": "50",
+  "pages": "742-754",
+  "doi": "10.1021/ci100050t",
+  "openAccess": false,
+  "verifiedVia": "PubMed PMID 20426451; Unpaywall reports is_oa false (oa_status closed) for 10.1021/ci100050t",
+  "note": "2 authors, so the full list is given. J Chem Inf Model 50(5); PubMed abbreviates the page range as 742-54, expanded here to 742-754. No PMC record and no free version found, so students will need library access. The ECFP paper.",
+  "corrections": "draft is correct in all fields (journal, year, volume 50, pages 742-754, title wording)",
+  "topic": "Cheminformatics",
+  "weeks7": [
+   5
+  ]
+ },
+ {
+  "id": "su2019",
+  "authorsShort": "Su M, Yang Q, Du Y, et al.",
+  "title": "Comparative assessment of scoring functions: the CASF-2016 update",
+  "venue": "Journal of Chemical Information and Modeling",
+  "year": 2019,
+  "volume": "59",
+  "pages": "895-913",
+  "doi": "10.1021/acs.jcim.8b00545",
+  "openAccess": false,
+  "verifiedVia": "PubMed PMID 30481020 (J Chem Inf Model 59(2):895-913)",
+  "note": "7 authors; J Chem Inf Model 59(2). Published online ahead of print on 11 December 2018 but assigned to the February 2019 issue, so 2019 is the correct citation year. No PMC record and no free full text found (the figshare item under this title is the ACS supporting-information deposit, not the article), so students will need library access. api.unpaywall.org is blocked by this session's egress policy, so OA was assessed from PubMed plus web search only. The benchmark itself is freely distributed via the PDBbind-CN server.",
+  "corrections": "draft is correct in all fields (journal, year 2019, volume 59, pages 895-913, title wording)",
+  "topic": "Scoring benchmarks",
+  "weeks7": [
+   5
+  ]
+ },
+ {
+  "id": "mysinger2012",
+  "authorsShort": "Mysinger MM, Carchia M, Irwin JJ, et al.",
+  "title": "Directory of useful decoys, enhanced (DUD-E): better ligands and decoys for better benchmarking",
+  "venue": "Journal of Medicinal Chemistry",
+  "year": 2012,
+  "volume": "55",
+  "pages": "6582-6594",
+  "doi": "10.1021/jm300687e",
+  "openAccess": true,
+  "verifiedVia": "PubMed PMID 22716043; free full text in PMC3405771",
+  "note": "4 authors (Mysinger MM, Carchia M, Irwin JJ, Shoichet BK); J Med Chem 55(14). PubMed abbreviates the page range as 6582-94, expanded here to 6582-6594. ACS sets the title in title case; it is given in sentence case here to match house style.",
+  "corrections": "journal, year, volume 55 and pages 6582-6594 are correct. Two style changes, not factual errors: with four authors the house style is three names plus 'et al.', so Shoichet BK has been moved into the 'et al.'; and the title has been put into sentence case",
+  "topic": "Scoring benchmarks",
+  "weeks7": [
+   5
+  ]
+ },
+ {
+  "id": "ballester2010",
+  "authorsShort": "Ballester PJ, Mitchell JBO",
+  "title": "A machine learning approach to predicting protein-ligand binding affinity with applications to molecular docking",
+  "venue": "Bioinformatics",
+  "year": 2010,
+  "volume": "26",
+  "pages": "1169-1175",
+  "doi": "10.1093/bioinformatics/btq112",
+  "openAccess": true,
+  "verifiedVia": "PubMed PMID 20236947; free full text in PMC3524828",
+  "note": "Bioinformatics 26(9); PubMed abbreviates the page range as 1169-75, expanded here to 1169-1175. The RF-Score paper.",
+  "corrections": "draft is correct in all fields",
+  "topic": "Scoring",
+  "weeks7": [
+   5
+  ]
+ },
+ {
+  "id": "mcnutt2021",
+  "authorsShort": "McNutt AT, Francoeur P, Aggarwal R, et al.",
+  "title": "GNINA 1.0: molecular docking with deep learning",
+  "venue": "Journal of Cheminformatics",
+  "year": 2021,
+  "volume": "13",
+  "pages": "43",
+  "doi": "10.1186/s13321-021-00522-2",
+  "openAccess": true,
+  "verifiedVia": "PubMed PMID 34108002; free full text in PMC8191141",
+  "note": "8 authors; Journal of Cheminformatics 13(1), article number 43 (not a page range).",
+  "corrections": "draft is correct in all fields",
+  "topic": "Scoring",
+  "weeks7": [
+   5
+  ]
+ },
+ {
+  "id": "sieg2019",
+  "authorsShort": "Sieg J, Flachsenberg F, Rarey M",
+  "title": "In need of bias control: evaluating chemical data for machine learning in structure-based virtual screening",
+  "venue": "Journal of Chemical Information and Modeling",
+  "year": 2019,
+  "volume": "59",
+  "pages": "947-961",
+  "doi": "10.1021/acs.jcim.8b00712",
+  "openAccess": false,
+  "verifiedVia": "PubMed PMID 30835112 (J Chem Inf Model 59(3):947-961)",
+  "note": "3 authors, so the full list is given. J Chem Inf Model 59(3). No PMC record and no free publisher or repository version found; api.unpaywall.org is blocked by this session's egress policy, so OA was assessed from PubMed plus web search only. Students will need library access. The authors' code is at github.com/rareylab/MLValidation.",
+  "corrections": "draft is correct in all fields (journal, year 2019, volume 59, pages 947-961, title wording)",
+  "topic": "Benchmark bias",
+  "weeks7": [
+   5
+  ]
+ },
+ {
+  "id": "truchon2007",
+  "authorsShort": "Truchon JF, Bayly CI",
+  "title": "Evaluating virtual screening methods: good and bad metrics for the \"early recognition\" problem",
+  "venue": "Journal of Chemical Information and Modeling",
+  "year": 2007,
+  "volume": "47",
+  "pages": "488-508",
+  "doi": "10.1021/ci600426e",
+  "openAccess": false,
+  "verifiedVia": "PubMed PMID 17288412; Unpaywall reports is_oa false (oa_status closed, no free location)",
+  "note": "2 authors, so the full list is given. J Chem Inf Model 47(2). The paper that introduced BEDROC. No PMC record and no free version found, so students will need library access.",
+  "corrections": "authors, journal, year, volume 47 and pages 488-508 are correct. One small fix: the published title puts \"early recognition\" in quotation marks, which the draft dropped",
+  "topic": "Metrics",
+  "weeks7": [
+   5
+  ]
+ },
+ {
+  "id": "wallach2018",
+  "authorsShort": "Wallach I, Heifets A",
+  "title": "Most ligand-based classification benchmarks reward memorization rather than generalization",
+  "venue": "Journal of Chemical Information and Modeling",
+  "year": 2018,
+  "volume": "58",
+  "pages": "916-932",
+  "doi": "10.1021/acs.jcim.7b00403",
+  "openAccess": true,
+  "verifiedVia": "PubMed PMID 29698607; open access confirmed via Unpaywall (green route, author version at arxiv.org/pdf/1706.06619)",
+  "note": "J Chem Inf Model 58(5). No PMC record; the freely readable version is the arXiv submitted manuscript (arXiv:1706.06619), so the published text may differ slightly.",
+  "corrections": "draft is correct in all fields",
+  "topic": "Benchmark bias",
+  "weeks7": [
+   1,
+   5
+  ]
+ },
+ {
+  "id": "buttenschoen2024",
+  "authorsShort": "Buttenschoen M, Morris GM, Deane CM",
+  "title": "PoseBusters: AI-based docking methods fail to generate physically valid poses or generalise to novel sequences",
+  "venue": "Chemical Science",
+  "year": 2024,
+  "volume": "15",
+  "pages": "3130-3139",
+  "doi": "10.1039/d3sc04185a",
+  "openAccess": true,
+  "verifiedVia": "PubMed PMID 38425520; free full text in PMC10901501",
+  "note": "3 authors, so the full list is given. Chemical Science 15(9); RSC open access. Published online 13 December 2023, in the 2024 volume/issue.",
+  "corrections": "draft is correct in all fields (journal, year 2024, volume 15, pages 3130-3139, author list and order)",
+  "topic": "Docking validation",
+  "weeks7": [
+   5,
+   7
+  ]
+ },
+ {
+  "id": "eastman2017",
+  "authorsShort": "Eastman P, Swails J, Chodera JD, et al.",
+  "title": "OpenMM 7: rapid development of high performance algorithms for molecular dynamics",
+  "venue": "PLOS Computational Biology",
+  "year": 2017,
+  "volume": "13",
+  "pages": "e1005659",
+  "doi": "10.1371/journal.pcbi.1005659",
+  "openAccess": true,
+  "verifiedVia": "PubMed PMID 28746339; free full text in PMC5549999",
+  "note": "13 authors; PLOS Computational Biology 13(7). e1005659 is the article number, not a page range - PLOS journals do not use continuous pagination, so no start/end pages exist for this paper. PLOS is fully gold open access (CC BY).",
+  "corrections": "draft is correct in all fields, including the article number: the record is PLOS Computational Biology 2017;13(7):e1005659, and e1005659 is confirmed as an article number rather than a first page",
+  "topic": "Molecular dynamics",
+  "weeks7": [
+   6
+  ]
+ },
+ {
+  "id": "maier2015",
+  "authorsShort": "Maier JA, Martinez C, Kasavajhala K, et al.",
+  "title": "ff14SB: improving the accuracy of protein side chain and backbone parameters from ff99SB",
+  "venue": "Journal of Chemical Theory and Computation",
+  "year": 2015,
+  "volume": "11",
+  "pages": "3696-3713",
+  "doi": "10.1021/acs.jctc.5b00255",
+  "openAccess": true,
+  "verifiedVia": "PubMed PMID 26574453; free full text in PMC4821407",
+  "note": "6 authors; J Chem Theory Comput 11(8). PubMed abbreviates the page range as 3696-713, expanded here to 3696-3713.",
+  "corrections": "draft is correct in all fields (journal, year, volume 11, pages 3696-3713, title wording)",
+  "topic": "Force fields",
+  "weeks7": [
+   6
+  ]
+ },
+ {
+  "id": "smith2017",
+  "authorsShort": "Smith JS, Isayev O, Roitberg AE",
+  "title": "ANI-1: an extensible neural network potential with DFT accuracy at force field computational cost",
+  "venue": "Chemical Science",
+  "year": 2017,
+  "volume": "8",
+  "pages": "3192-3203",
+  "doi": "10.1039/c6sc05720a",
+  "openAccess": true,
+  "verifiedVia": "PubMed PMID 28507695; free full text in PMC5414547",
+  "note": "3 authors, so the full list is given. Chemical Science 8(4); RSC gold open access.",
+  "corrections": "draft is correct in all fields",
+  "topic": "ML potentials",
+  "weeks7": [
+   6
+  ]
+ },
+ {
+  "id": "batzner2022",
+  "authorsShort": "Batzner S, Musaelian A, Sun L, et al.",
+  "title": "E(3)-equivariant graph neural networks for data-efficient and accurate interatomic potentials",
+  "venue": "Nature Communications",
+  "year": 2022,
+  "volume": "13",
+  "pages": "2453",
+  "doi": "10.1038/s41467-022-29939-5",
+  "openAccess": true,
+  "verifiedVia": "PubMed PMID 35508450; free full text in PMC9068614",
+  "note": "9 authors; Nature Communications 13(1), article number 2453. The NequIP paper.",
+  "corrections": "draft is correct in all fields",
+  "topic": "ML potentials",
+  "weeks7": [
+   6
+  ]
+ },
+ {
+  "id": "batatia2022",
+  "authorsShort": "Batatia I, Kovács DP, Simm GNC, et al.",
+  "title": "MACE: higher order equivariant message passing neural networks for fast and accurate force fields",
+  "venue": "NeurIPS 2022",
+  "year": 2022,
+  "volume": null,
+  "pages": null,
+  "doi": null,
+  "openAccess": true,
+  "verifiedVia": "official proceedings page papers.nips.cc/paper_files/paper/2022/hash/4a36c3c51af11ed9f34615b81edb5bbc-Abstract-Conference.html ('Advances in Neural Information Processing Systems 35 (NeurIPS 2022)'); arXiv abstract page arxiv.org/abs/2206.07697 fetched, whose comments field also reads 'Advances in Neural Information Processing Systems, 2022'",
+  "note": "5 authors (Batatia I, Kovács DP, Simm GNC, Ortner C, Csányi G) - note the diacritics: Dávid Péter Kovács and Gábor Csányi. arXiv:2206.07697. No publisher DOI (only the arXiv DOI 10.48550/arXiv.2206.07697), and NeurIPS proceedings pages are not given on the official site, so volume and pages are null. Free PDF at papers.nips.cc and arXiv.",
+  "corrections": "draft is correct (title wording and venue NeurIPS 2022). As with the other NeurIPS entry, the draft's '35' is the proceedings volume number rather than a journal volume, so it has been dropped from the volume field",
+  "topic": "ML potentials",
+  "weeks7": [
+   6
+  ]
+ },
+ {
+  "id": "kovacs2023",
+  "authorsShort": "Kovács DP, Moore JH, Browning NJ, et al.",
+  "title": "MACE-OFF: short-range transferable machine learning force fields for organic molecules",
+  "venue": "Journal of the American Chemical Society",
+  "year": 2025,
+  "volume": "147",
+  "pages": "17598-17611",
+  "doi": "10.1021/jacs.4c07099",
+  "openAccess": true,
+  "verifiedVia": "PubMed PMID 40387214 (J Am Chem Soc 147(21):17598-17611, 19 May 2025); free full text in PMC12123624; arXiv abstract page for 2312.15211 fetched to confirm the preprint lineage",
+  "note": "Yes, this has been formally published since the preprint: Journal of the American Chemical Society 2025, volume 147, issue 21, pages 17598-17611, doi 10.1021/jacs.4c07099, freely readable in PMC12123624. 11 authors (Kovács DP, Moore JH, Browning NJ, Batatia I, Horton JT, Pu Y, Kapil V, Witt WC, Magdău IB, Cole DJ, Csányi G). The preprint is arXiv:2312.15211, first submitted 23 December 2023. Note the title changed between preprint and journal: the arXiv v1 was headed 'MACE-OFF23: Transferable Machine Learning Force Fields for Organic Molecules' and the arXiv record now reads 'MACE-OFF: Transferable Short Range Machine Learning Force Fields for Organic Molecules', while the published JACS title is 'MACE-OFF: Short-Range Transferable Machine Learning Force Fields for Organic Molecules'. The published title is used here. 'MACE-OFF23' remains the name of the released model series (github.com/ACEsuit/mace-off), so it is worth keeping in the syllabus prose even though it is no longer in the article title. The record id kovacs2023 is retained as given, but the citation year is 2025.",
+  "corrections": "the draft is out of date and must be changed. It cites this as an arXiv 2023 preprint with no venue, volume or pages; the work was published in the Journal of the American Chemical Society in 2025, 147:17598-17611, doi 10.1021/jacs.4c07099. The year changes from 2023 to 2025 and the title changes from 'MACE-OFF23: transferable machine learning force fields for organic molecules' to the published 'MACE-OFF: short-range transferable machine learning force fields for organic molecules'. Cite the JACS version, not the preprint",
+  "topic": "ML potentials",
+  "weeks7": [
+   6
+  ]
+ },
+ {
+  "id": "musaelian2023",
+  "authorsShort": "Musaelian A, Batzner S, Johansson A, et al.",
+  "title": "Learning local equivariant representations for large-scale atomistic dynamics",
+  "venue": "Nature Communications",
+  "year": 2023,
+  "volume": "14",
+  "pages": "579",
+  "doi": "10.1038/s41467-023-36329-y",
+  "openAccess": true,
+  "verifiedVia": "PubMed PMID 36737620; free full text in PMC9898554",
+  "note": "7 authors; Nature Communications 14(1), article number 579. The Allegro paper.",
+  "corrections": "draft is correct in all fields",
+  "topic": "ML potentials",
+  "weeks7": [
+   6
+  ]
+ },
+ {
+  "id": "eastman2024",
+  "authorsShort": "Eastman P, Galvelis R, Peláez RP, et al.",
+  "title": "OpenMM 8: molecular dynamics simulation with machine learning potentials",
+  "venue": "The Journal of Physical Chemistry B",
+  "year": 2024,
+  "volume": "128",
+  "pages": "109-116",
+  "doi": "10.1021/acs.jpcb.3c06662",
+  "openAccess": true,
+  "verifiedVia": "PubMed PMID 38154096 (J Phys Chem B 128(1):109-116); Crossref record for 10.1021/acs.jpcb.3c06662 confirms container-title 'The Journal of Physical Chemistry B', volume 128, issue 1, pages 109-116; free full text in PMC10846090",
+  "note": "25 authors; The Journal of Physical Chemistry B 128(1), the 11 January 2024 issue (ACS ASAP 28 December 2023). Also on arXiv as arXiv:2310.03121, which PubMed indexes separately as PMID 37986730. Journal double-checked because OpenMM papers are spread across venues: OpenMM 7 appeared in PLOS Computational Biology, but OpenMM 8 is in The Journal of Physical Chemistry B — the ACS DOI prefix 10.1021/acs.jpcb, the PubMed journal title and the Crossref container-title all agree.",
+  "corrections": "the draft journal is in fact correct — this is The Journal of Physical Chemistry B, volume 128, pages 109-116, 2024 — so no change was needed beyond writing the journal name with its leading 'The'. Volume, pages and year all check out",
+  "topic": "ML potentials",
+  "weeks7": [
+   6
+  ]
+ },
+ {
+  "id": "barducci2008",
+  "authorsShort": "Barducci A, Bussi G, Parrinello M",
+  "title": "Well-tempered metadynamics: a smoothly converging and tunable free-energy method",
+  "venue": "Physical Review Letters",
+  "year": 2008,
+  "volume": "100",
+  "pages": "020603",
+  "doi": "10.1103/PhysRevLett.100.020603",
+  "openAccess": true,
+  "verifiedVia": "PubMed PMID 18232845 (Phys Rev Lett 100(2):020603); freely readable version at arxiv.org/abs/0803.3861, whose abstract text matches the published abstract",
+  "note": "3 authors, so the full list is given. Physical Review Letters 100(2); 020603 is an article number, not a page range. The APS version is paywalled; the free version is arXiv:0803.3861.",
+  "corrections": "draft is correct in all fields (journal, year 2008, volume 100, article number 020603, title wording)",
+  "topic": "Enhanced sampling",
+  "weeks7": [
+   6
+  ]
+ },
+ {
+  "id": "bonati2020",
+  "authorsShort": "Bonati L, Rizzi V, Parrinello M",
+  "title": "Data-driven collective variables for enhanced sampling",
+  "venue": "Journal of Physical Chemistry Letters",
+  "year": 2020,
+  "volume": "11",
+  "pages": "2998-3004",
+  "doi": "10.1021/acs.jpclett.0c00535",
+  "openAccess": true,
+  "verifiedVia": "PubMed PMID 32239945 (J Phys Chem Lett 11(8):2998-3004, 2 Apr 2020); Unpaywall reports is_oa true (oa_status green, free author version at arxiv.org/pdf/2002.06562)",
+  "note": "3 authors, so the full list is given. Volume and pages confirmed: Journal of Physical Chemistry Letters 11(8), pages 2998-3004. No PMC record; the freely readable version is the arXiv preprint arXiv:2002.06562, so the published text may differ slightly. The DeepLDA paper.",
+  "corrections": "draft is correct in all fields; volume 11 and pages 2998-3004 were checked specifically and both hold",
+  "topic": "Enhanced sampling",
+  "weeks7": [
+   6
+  ]
+ },
+ {
+  "id": "noe2019",
+  "authorsShort": "Noé F, Olsson S, Köhler J, et al.",
+  "title": "Boltzmann generators: sampling equilibrium states of many-body systems with deep learning",
+  "venue": "Science",
+  "year": 2019,
+  "volume": "365",
+  "pages": "eaaw1147",
+  "doi": "10.1126/science.aaw1147",
+  "openAccess": true,
+  "verifiedVia": "PubMed PMID 31488660; arXiv:1812.01729 confirmed as a freely readable preprint version",
+  "note": "4 authors (Noé F, Olsson S, Köhler J, Wu H); Science 365(6457), article number eaaw1147 (no conventional page range). The Science version is paywalled; the arXiv preprint is free.",
+  "corrections": "journal, year, volume 365 and article number eaaw1147 are correct. Two fixes: author surnames need their diacritics — Noé and Köhler, not 'Noe' and 'Kohler'; and with four authors the house style is three names plus 'et al.', so the draft's full four-author list has been shortened",
+  "topic": "Enhanced sampling",
+  "weeks7": [
+   6
+  ]
+ },
+ {
+  "id": "husic2018",
+  "authorsShort": "Husic BE, Pande VS",
+  "title": "Markov state models: from an art to a science",
+  "venue": "Journal of the American Chemical Society",
+  "year": 2018,
+  "volume": "140",
+  "pages": "2386-2396",
+  "doi": "10.1021/jacs.7b12191",
+  "openAccess": false,
+  "verifiedVia": "PubMed PMID 29323881; Unpaywall reports is_oa false (oa_status closed) for 10.1021/jacs.7b12191",
+  "note": "2 authors, so the full list is given. J Am Chem Soc 140(7); a Perspective/review article. No PMC record and no free version found, so students will need library access. ACS titles it 'Markov State Models: From an Art to a Science'; rendered in sentence case here per house style.",
+  "corrections": "draft is correct in all fields (journal, year, volume 140, pages 2386-2396, both authors named)",
+  "topic": "Markov state models",
+  "weeks7": [
+   6
+  ]
+ },
+ {
+  "id": "genheden2015",
+  "authorsShort": "Genheden S, Ryde U",
+  "title": "The MM/PBSA and MM/GBSA methods to estimate ligand-binding affinities",
+  "venue": "Expert Opinion on Drug Discovery",
+  "year": 2015,
+  "volume": "10",
+  "pages": "449-461",
+  "doi": "10.1517/17460441.2015.1032936",
+  "openAccess": true,
+  "verifiedVia": "PubMed PMID 25835573; free full text in PMC4487606",
+  "note": "2 authors, so the full list is given. Expert Opinion on Drug Discovery 10(5); PubMed abbreviates the page range as 449-61, expanded here to 449-461. Review article.",
+  "corrections": "draft is correct in all fields (journal, year 2015, volume 10, pages 449-461, title wording)",
+  "topic": "Free energy",
+  "weeks7": [
+   6
+  ]
+ },
+ {
+  "id": "berman2000",
+  "authorsShort": "Berman HM, Westbrook J, Feng Z, et al.",
+  "title": "The Protein Data Bank",
+  "venue": "Nucleic Acids Research",
+  "year": 2000,
+  "volume": "28",
+  "pages": "235-242",
+  "doi": "10.1093/nar/28.1.235",
+  "openAccess": true,
+  "verifiedVia": "PubMed PMID 10592235; free full text in PMC102472; RCSB PDB policies page (rcsb.org/pages/policies) fetched to confirm citation guidance",
+  "note": "8 authors; Nucleic Acids Research 28(1); PubMed abbreviates the page range as 235-42, expanded here to 235-242. A more current PDB citation does exist and a reading list should give it alongside this one: RCSB PDB's own policies page still names this 2000 paper as the primary citation for the archive, but also asks users to cite the current resource description, Burley SK, Bhatt R, Bhikadiya C, et al., 'Updated resources for exploring experimentally-determined PDB structures and Computed Structure Models at the RCSB Protein Data Bank', Nucleic Acids Research 2025;53(D1):D564-D574, doi 10.1093/nar/gkae1091, PMID 39607707, free in PMC11701563. Recommendation: keep Berman 2000 as the historical/foundational citation and add Burley 2025 as the one students should cite for the PDB as it exists today (it also covers Computed Structure Models, which the 2000 paper predates). RCSB additionally asks that the website be referenced as RCSB.org.",
+  "corrections": "draft is correct in all fields (journal, year, volume 28, pages 235-242, title). It is not wrong, but it is incomplete as a reading-list entry: pair it with Burley et al. 2025, Nucleic Acids Research 53:D564-D574, as the current PDB reference",
+  "topic": "Databases",
+  "weeks7": [
+   1
+  ]
+ },
+ {
+  "id": "uniprot2023",
+  "authorsShort": "The UniProt Consortium",
+  "title": "UniProt: the Universal Protein Knowledgebase in 2023",
+  "venue": "Nucleic Acids Research",
+  "year": 2023,
+  "volume": "51",
+  "pages": "D523-D531",
+  "doi": "10.1093/nar/gkac1052",
+  "openAccess": true,
+  "verifiedVia": "PubMed PMID 36408920; free full text in PMC9825514",
+  "note": "Collective/corporate author; Nucleic Acids Research 51(D1), the database issue.",
+  "corrections": "draft is correct in all fields",
+  "topic": "Databases",
+  "weeks7": [
+   1
+  ]
+ },
+ {
+  "id": "zdrazil2024",
+  "authorsShort": "Zdrazil B, Felix E, Hunter F, et al.",
+  "title": "The ChEMBL Database in 2023: a drug discovery platform spanning multiple bioactivity data types and time periods",
+  "venue": "Nucleic Acids Research",
+  "year": 2024,
+  "volume": "52",
+  "pages": "D1180-D1192",
+  "doi": "10.1093/nar/gkad1004",
+  "openAccess": true,
+  "verifiedVia": "PubMed PMID 37933841; free full text in PMC10767899",
+  "note": "20 authors; Nucleic Acids Research 52(D1), the 2024 database issue (published 5 January 2024). 'ChEMBL Database' is capitalised in the published title, so it is kept that way.",
+  "corrections": "journal, year 2024, volume 52 and pages D1180-D1192 are all correct, but the draft title was truncated. The full published title is 'The ChEMBL Database in 2023: a drug discovery platform spanning multiple bioactivity data types and time periods' — the draft stopped at 'The ChEMBL Database in 2023' and dropped the subtitle",
+  "topic": "Databases",
+  "weeks7": [
+   1,
+   5
+  ]
+ },
+ {
+  "id": "cock2009",
+  "authorsShort": "Cock PJA, Antao T, Chang JT, et al.",
+  "title": "Biopython: freely available Python tools for computational molecular biology and bioinformatics",
+  "venue": "Bioinformatics",
+  "year": 2009,
+  "volume": "25",
+  "pages": "1422-1423",
+  "doi": "10.1093/bioinformatics/btp163",
+  "openAccess": true,
+  "verifiedVia": "PubMed PMID 19304878; free full text in PMC2682512",
+  "note": "11 authors; Bioinformatics 25(11). PubMed abbreviates the page range as 1422-3, expanded here to 1422-1423, and renders the first author's initials as 'PJ'; the full form Cock PJA (Peter J. A. Cock) is used above, matching the draft.",
+  "corrections": "draft is correct in all fields (journal, year 2009, volume 25, pages 1422-1423, title wording)",
+  "topic": "Software",
+  "weeks7": [
+   1
+  ]
+ },
+ {
+  "id": "chuang2020",
+  "authorsShort": "Chuang KV, Gunsalus LM, Keiser MJ",
+  "title": "Learning molecular representations for medicinal chemistry",
+  "venue": "Journal of Medicinal Chemistry",
+  "year": 2020,
+  "volume": "63",
+  "pages": "8705-8722",
+  "doi": "10.1021/acs.jmedchem.0c00385",
+  "openAccess": true,
+  "verifiedVia": "PubMed PMID 32366098; Unpaywall reports is_oa true (oa_status hybrid, publisher CC-BY-NC-ND PDF at pubs.acs.org)",
+  "note": "3 authors, so the full list is given. J Med Chem 63(16). A review (Miniperspective). No PMC record, but the publisher version is free to read.",
+  "corrections": "draft is correct in all fields (all three authors named, journal, year, volume 63, pages 8705-8722)",
+  "topic": "ML foundations",
+  "weeks7": [
+   1,
+   5
+  ]
+ },
+ {
+  "id": "walters2021",
+  "authorsShort": "Walters WP, Barzilay R",
+  "title": "Critical assessment of AI in drug discovery",
+  "venue": "Expert Opinion on Drug Discovery",
+  "year": 2021,
+  "volume": "16",
+  "pages": "937-947",
+  "doi": "10.1080/17460441.2021.1915982",
+  "openAccess": false,
+  "verifiedVia": "PubMed PMID 33870801; Unpaywall reports is_oa false (oa_status closed)",
+  "note": "Expert Opinion on Drug Discovery 16(9). No PMC record and no free version found, so students will need library access.",
+  "corrections": "draft is correct in all fields",
+  "topic": "ML foundations",
+  "weeks7": [
+   1,
+   7
+  ]
+ },
+ {
+  "id": "goodfellow2016",
+  "authorsShort": "Goodfellow I, Bengio Y, Courville A",
+  "title": "Deep learning",
+  "venue": "MIT Press",
+  "year": 2016,
+  "volume": null,
+  "pages": null,
+  "doi": null,
+  "openAccess": true,
+  "verifiedVia": "publisher-endorsed book site deeplearningbook.org fetched directly; it gives the authors, title, MIT Press and 2016 in its own BibTeX entry and states 'The online version of the book is now complete and will remain available online for free'",
+  "note": "3 authors, so the full list is given. A book, so volume and pages are not applicable and it has no DOI. The free full text is at https://www.deeplearningbook.org (note the URL is deeplearningbook.org, not deeplearning.org); the HTML chapters are free to read, though MIT Press does not distribute a free PDF of the whole book.",
+  "corrections": "draft is correct: Goodfellow I, Bengio Y, Courville A, Deep Learning, MIT Press, 2016. Two additions rather than fixes — volume, pages and doi are set to null because they do not apply to a book, and the free online edition at deeplearningbook.org is recorded so students do not need to buy a copy",
+  "topic": "Textbook",
+  "weeks7": [
+   1
+  ]
+ },
+ {
+  "id": "bishop2024",
+  "authorsShort": "Bishop CM, Bishop H",
+  "title": "Deep learning: foundations and concepts",
+  "venue": "Springer",
+  "year": 2024,
+  "volume": null,
+  "pages": null,
+  "doi": "10.1007/978-3-031-45468-4",
+  "openAccess": true,
+  "verifiedVia": "publisher page link.springer.com/book/10.1007/978-3-031-45468-4 fetched (Christopher M. Bishop and Hugh Bishop, Springer Cham, copyright 2024, book DOI 10.1007/978-3-031-45468-4, hardcover ISBN 978-3-031-45467-7, eBook ISBN 978-3-031-45468-4); authors' site bishopbook.com fetched for the free online edition",
+  "note": "2 authors, so the full list is given. Springer lists a DOI for the whole book, 10.1007/978-3-031-45468-4, so doi is populated rather than null; volume and pages are null, as this is a monograph and not part of a numbered series. The publisher's own capitalisation is 'Deep Learning: Foundations and Concepts'; rendered in sentence case above per house style. The Springer eBook and hardcover are paid, and the book is NOT open access at the publisher, but the authors provide a free-to-read online edition at bishopbook.com - that is the basis for openAccess true, so point students at bishopbook.com rather than at Springer.",
+  "corrections": "draft is correct: publisher Springer and year 2024 both check out. One nuance worth recording: the eBook was released on 1 November 2023 and the hardcover on 2 November 2023, but the Springer copyright year is 2024, so 2024 is the year to cite",
+  "topic": "Textbook",
+  "weeks7": [
+   1
+  ]
+ },
+ {
+  "id": "branden",
+  "authorsShort": "Branden CI, Tooze J",
+  "title": "Introduction to protein structure",
+  "venue": "Garland Science",
+  "year": 1999,
+  "volume": null,
+  "pages": null,
+  "doi": "10.1201/9781136969898",
+  "openAccess": false,
+  "verifiedVia": "Routledge/Taylor & Francis catalogue page for ISBN 9780815323051 (2nd edition, Garland Science, 1999, 424 pp.) and the Taylor & Francis book record at doi 10.1201/9781136969898, both fetched",
+  "note": "The draft's edition, publisher and year all check out: 2nd edition, Garland Science (Taylor & Francis), 1999, 424 pages; print ISBN 9780815323051 (paperback) / 9780815323044 (hardback). The 1999 printing was issued by Garland Publishing, New York, which is the same imprint now carried as Garland Science under Taylor & Francis, so 'Garland Science 1999' is a fair rendering. The DOI given is the publisher's record for this 2nd edition as re-released electronically by Taylor & Francis (catalogue date 2012); it is the same second edition, not a new one. On whether a newer edition exists: no. There is no 3rd edition. The publisher's current catalogue lists the 2nd edition (1999) as the latest, and searches turned up only the 1st edition (1991, ISBN 9780815302704) and this 2nd edition. So the 2nd edition IS the current one and the reading list can point students at it without reservation. Worth flagging to students that a 1999 structural biology textbook is now dated in its coverage (nothing on structure prediction by deep learning, and PDB content figures long superseded), so it should be paired with current primary literature rather than used alone.",
+  "corrections": "draft is correct: 2nd edition, Garland Science, 1999 all confirmed. Author initials expanded correctly to Branden CI, Tooze J (Carl Ivar Branden, John Tooze), and the title put in sentence case. No newer edition exists, so no update is needed",
+  "topic": "Textbook",
+  "weeks7": [
+   1
+  ]
+ },
+ {
+  "id": "burley2025",
+  "authorsShort": "Burley SK, Bhikadiya C, Bi C, et al.",
+  "title": "Updated resources for exploring experimentally-determined PDB structures and Computed Structure Models at the RCSB Protein Data Bank",
+  "venue": "Nucleic Acids Research",
+  "year": 2025,
+  "volume": "53",
+  "pages": "D564-D574",
+  "doi": "10.1093/nar/gkae1091",
+  "openAccess": true,
+  "verifiedVia": "PubMed PMID 39607707",
+  "note": "RCSB names Berman 2000 as the primary archive citation but asks users to cite the current resource description alongside it.",
+  "corrections": "Added during verification: not in the original draft lists.",
+  "topic": "Databases",
+  "weeks7": [
+   1
+  ]
+ }
+]

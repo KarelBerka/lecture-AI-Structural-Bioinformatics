@@ -1,0 +1,42 @@
+# Course kernel for the AI4StrucBio workshops (Weeks 1-7).
+# The default MetaCentrum JupyterHub kernel is Python 3.6, which is too old for several of these
+# packages. Build this environment once, register it as a Jupyter kernel, then pick it per notebook.
+# See SETUP_MetaCentrum.md for the step-by-step.
+name: ai4strucbio
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11
+  - pip
+  # --- Jupyter kernel registration ---
+  - ipykernel
+  - nb_conda_kernels
+  # --- core, every week ---
+  - numpy
+  - pandas
+  - matplotlib
+  - scipy
+  - tabulate            # pandas .to_markdown()
+  # --- structure handling ---
+  - biopython
+  - biotite             # Week 3
+  - mdanalysis          # Week 6
+  - mdtraj              # Week 6 (optional cross-check)
+  # --- ML / embeddings ---
+  - pytorch             # Weeks 1, 3 (CPU build is enough)
+  - scikit-learn        # Weeks 3, 5
+  - umap-learn          # Week 3
+  - transformers        # Week 3 extension only
+  # --- disorder / docking / simulation ---
+  - metapredict         # Week 2 (pip fallback: IUPred2A web server)
+  - rdkit               # Week 5
+  - openmm              # Week 6
+  # --- geometry / validation command-line tools (conda-forge/bioconda) ---
+  - dssp                # provides mkdssp (Week 1, 3); notebooks also have an approx fallback
+  - tmtools             # TM-align python bindings; or install the TMalign binary separately
+  - pip:
+      - py3Dmol         # not required (notebooks use Mol* in the browser), kept for convenience
+# NOT on conda and NOT needed in the 90-min sessions (inspection only; run in the extension):
+#   AutoDock Vina, GNINA, RF-Score/ODDT, P2Rank, RFdiffusion, ProteinMPNN, ColabFold, openmm-ml.
+#   Their OUTPUTS are shipped in the instructor bundle; the notebooks read those outputs.

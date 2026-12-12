@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 340" style="font-family:Calibri,Arial,sans-serif;background:#ffffff">
+  <defs>
+    <marker id="aB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#065A82"/></marker>
+    <marker id="aO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#E07A3F"/></marker>
+  </defs>
+  <rect width="920" height="340" fill="#ffffff"/>
+  <text x="460" y="28" text-anchor="middle" font-size="20" font-weight="bold" fill="#065A82">From Multi-Stage Distance Folding (AF1) to End-to-End 3D (AF2)</text>
+
+  <!-- Row 1: AlphaFold 1 -->
+  <text x="24" y="64" font-size="15" font-weight="bold" fill="#E07A3F">AlphaFold 1 (CASP13, 2018) — staged pipeline</text>
+  <rect x="24" y="76" width="140" height="72" rx="9" fill="#FFF4EC" stroke="#E07A3F" stroke-width="2"/>
+  <text x="94" y="106" text-anchor="middle" font-size="14" font-weight="bold" fill="#334E68">Sequence + MSA</text>
+  <text x="94" y="128" text-anchor="middle" font-size="12" fill="#627D98">coevolution features</text>
+  <line x1="164" y1="112" x2="200" y2="112" stroke="#E07A3F" stroke-width="2.2" marker-end="url(#aO)"/>
+
+  <rect x="204" y="76" width="190" height="72" rx="9" fill="#FFF4EC" stroke="#E07A3F" stroke-width="2"/>
+  <text x="299" y="106" text-anchor="middle" font-size="14" font-weight="bold" fill="#334E68">2D ResNet (CNN)</text>
+  <text x="299" y="128" text-anchor="middle" font-size="12" fill="#627D98">predicts distance &amp; angle bins</text>
+  <line x1="394" y1="112" x2="430" y2="112" stroke="#E07A3F" stroke-width="2.2" marker-end="url(#aO)"/>
+
+  <rect x="434" y="76" width="215" height="72" rx="9" fill="#FFF4EC" stroke="#E07A3F" stroke-width="2"/>
+  <text x="541" y="106" text-anchor="middle" font-size="14" font-weight="bold" fill="#334E68">Potential + Gradient Descent</text>
+  <text x="541" y="128" text-anchor="middle" font-size="12" fill="#627D98">separate optimization step</text>
+  <line x1="649" y1="112" x2="685" y2="112" stroke="#E07A3F" stroke-width="2.2" marker-end="url(#aO)"/>
+
+  <rect x="689" y="76" width="205" height="72" rx="9" fill="#F8FAFC" stroke="#627D98" stroke-width="1.8"/>
+  <text x="791" y="106" text-anchor="middle" font-size="14" font-weight="bold" fill="#334E68">3D Backbone Model</text>
+  <text x="791" y="128" text-anchor="middle" font-size="12" fill="#627D98">no feedback to sequence net</text>
+
+  <!-- Row 2: AlphaFold 2 -->
+  <text x="24" y="200" font-size="15" font-weight="bold" fill="#065A82">AlphaFold 2 (CASP14, 2020) — end-to-end differentiable with recycling</text>
+  <rect x="24" y="212" width="140" height="76" rx="9" fill="#EFF6FA" stroke="#065A82" stroke-width="2"/>
+  <text x="94" y="242" text-anchor="middle" font-size="14" font-weight="bold" fill="#065A82">MSA + Templates</text>
+  <text x="94" y="264" text-anchor="middle" font-size="12" fill="#627D98">sequence &amp; pair inputs</text>
+  <line x1="164" y1="250" x2="200" y2="250" stroke="#065A82" stroke-width="2.2" marker-end="url(#aB)"/>
+
+  <rect x="204" y="212" width="210" height="76" rx="9" fill="#065A82" stroke="#065A82" stroke-width="2"/>
+  <text x="309" y="242" text-anchor="middle" font-size="15" font-weight="bold" fill="#ffffff">Evoformer (48 blocks)</text>
+  <text x="309" y="264" text-anchor="middle" font-size="12" fill="#DCEEF8">joint MSA ↔ pair attention</text>
+  <line x1="414" y1="250" x2="450" y2="250" stroke="#065A82" stroke-width="2.2" marker-end="url(#aB)"/>
+
+  <rect x="454" y="212" width="215" height="76" rx="9" fill="#1C7293" stroke="#1C7293" stroke-width="2"/>
+  <text x="561" y="242" text-anchor="middle" font-size="15" font-weight="bold" fill="#ffffff">Structure Module (IPA)</text>
+  <text x="561" y="264" text-anchor="middle" font-size="12" fill="#DCEEF8">SE(3) rigid frames directly</text>
+  <line x1="669" y1="250" x2="705" y2="250" stroke="#065A82" stroke-width="2.2" marker-end="url(#aB)"/>
+
+  <rect x="709" y="212" width="185" height="76" rx="9" fill="#EDF7ED" stroke="#2E7D32" stroke-width="2"/>
+  <text x="801" y="242" text-anchor="middle" font-size="14" font-weight="bold" fill="#2E7D32">All-Atom 3D + pLDDT</text>
+  <text x="801" y="264" text-anchor="middle" font-size="12" fill="#334E68">+ PAE confidence</text>
+
+  <!-- Recycle arrow -->
+  <path d="M 801 288 L 801 318 L 309 318 L 309 292" fill="none" stroke="#065A82" stroke-width="2.2" stroke-dasharray="6,4" marker-end="url(#aB)"/>
+  <text x="555" y="312" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#065A82">Recycling (3×): predicted 3D coords &amp; representations fed back</text>
+</svg>

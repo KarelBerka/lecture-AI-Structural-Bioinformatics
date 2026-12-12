@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 340" style="font-family:Calibri,Arial,sans-serif;background:#ffffff">
+  <rect width="920" height="340" fill="#ffffff"/>
+  <text x="460" y="28" text-anchor="middle" font-size="19" font-weight="bold" fill="#065A82">Explicit Lipid Context in AlphaFold 3 Prevents Artificial Domain Collapse</text>
+
+  <!-- Panel A: 0 lipids -->
+  <rect x="20" y="48" width="275" height="252" rx="10" fill="#FDEDEC" stroke="#C0392B" stroke-width="1.8"/>
+  <text x="157" y="72" text-anchor="middle" font-size="14.5" font-weight="bold" fill="#C0392B">0 lipids (apo chain only)</text>
+  <!-- Collapsed domains touching -->
+  <ellipse cx="122" cy="148" rx="48" ry="34" fill="#065A82" opacity="0.88"/>
+  <text x="122" y="152" text-anchor="middle" font-size="12" font-weight="bold" fill="#fff">Extracellular</text>
+  <ellipse cx="185" cy="196" rx="52" ry="34" fill="#1C7293" opacity="0.88"/>
+  <text x="185" y="200" text-anchor="middle" font-size="12" font-weight="bold" fill="#fff">Intracellular</text>
+  <!-- Bent TM helix -->
+  <path d="M 102 182 Q 86 226 142 222" fill="none" stroke="#E07A3F" stroke-width="7" stroke-linecap="round"/>
+  <text x="157" y="264" text-anchor="middle" font-size="12" fill="#334E68">Spurious domain–domain contact</text>
+  <text x="157" y="282" text-anchor="middle" font-size="11.5" fill="#C0392B">(no physical membrane barrier)</text>
+
+  <!-- Panel B: 15-30 lipids -->
+  <rect x="322" y="48" width="275" height="252" rx="10" fill="#FFF4EC" stroke="#E07A3F" stroke-width="1.8"/>
+  <text x="459" y="72" text-anchor="middle" font-size="14.5" font-weight="bold" fill="#E07A3F">15–30 lipids (partial belt)</text>
+  <ellipse cx="459" cy="112" rx="46" ry="24" fill="#065A82" opacity="0.9"/>
+  <text x="459" y="116" text-anchor="middle" font-size="12" font-weight="bold" fill="#fff">Extracellular</text>
+  <!-- Membrane lipids -->
+  <rect x="396" y="146" width="126" height="44" rx="8" fill="#FDE3C8" stroke="#E07A3F" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="459" y1="136" x2="459" y2="206" stroke="#E07A3F" stroke-width="9" stroke-linecap="round"/>
+  <text x="430" y="172" text-anchor="middle" font-size="11" fill="#334E68">lipids</text>
+  <ellipse cx="459" cy="230" rx="50" ry="24" fill="#1C7293" opacity="0.9"/>
+  <text x="459" y="234" text-anchor="middle" font-size="12" font-weight="bold" fill="#fff">Intracellular</text>
+  <text x="459" y="274" text-anchor="middle" font-size="12" fill="#334E68">Transmembrane helix straightens;</text>
+  <text x="459" y="290" text-anchor="middle" font-size="11.5" fill="#334E68">domains begin to separate</text>
+
+  <!-- Panel C: ~60 lipids -->
+  <rect x="624" y="48" width="276" height="252" rx="10" fill="#EDF7ED" stroke="#2E7D32" stroke-width="1.8"/>
+  <text x="762" y="72" text-anchor="middle" font-size="14.5" font-weight="bold" fill="#2E7D32">~60 lipids (bilayer slab)</text>
+  <ellipse cx="762" cy="108" rx="46" ry="23" fill="#065A82" opacity="0.95"/>
+  <text x="762" y="112" text-anchor="middle" font-size="12" font-weight="bold" fill="#fff">Extracellular</text>
+  <rect x="654" y="142" width="216" height="48" rx="8" fill="#FCE0C2" stroke="#E07A3F" stroke-width="2"/>
+  <line x1="762" y1="131" x2="762" y2="206" stroke="#065A82" stroke-width="9" stroke-linecap="round"/>
+  <text x="702" y="170" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#334E68">lipid bilayer</text>
+  <text x="822" y="170" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#334E68">TM helix</text>
+  <ellipse cx="762" cy="232" rx="50" ry="23" fill="#1C7293" opacity="0.95"/>
+  <text x="762" y="236" text-anchor="middle" font-size="12" font-weight="bold" fill="#fff">Intracellular</text>
+  <text x="762" y="274" text-anchor="middle" font-size="12" fill="#2E7D32">Clear domain separation; note:</text>
+  <text x="762" y="290" text-anchor="middle" font-size="11.5" fill="#334E68">excess lipids may form side micelles</text>
+
+  <text x="460" y="326" text-anchor="middle" font-size="11.5" fill="#627D98">Conceptual schematic illustrating the lipid-context effect reported by K. Berka (@caco3cz) and S. Ovchinnikov (2024)</text>
+</svg>

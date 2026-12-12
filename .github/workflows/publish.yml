@@ -1,0 +1,25 @@
+name: Publish Course
+
+on:
+  push:
+    branches:
+      - main
+    tags:
+      - 'ZS*'
+      - 'LS*'
+      - 'v*'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  publish:
+    uses: chemdatalab/.github/.github/workflows/build-course.yml@main
+    with:
+      course_code: 'MUNI-C3760-AI4StrucBio'
+      course_title: 'AI in Structural Bioinformatics (MUNI C3760)'
+      lang: 'en'
+      theme: 'upol-16x9'

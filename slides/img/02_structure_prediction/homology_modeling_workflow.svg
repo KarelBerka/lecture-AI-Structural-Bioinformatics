@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 220" style="font-family:Calibri,Arial,sans-serif;background:#ffffff">
+  <defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#44546A"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#006BAB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#ED7D31"/></marker></defs>
+  <rect x="0" y="0" width="860" height="220" fill="#ffffff"/>
+  <text x="430.0" y="28" text-anchor="middle" font-size="20" font-weight="bold" fill="#006BAB">Template-Based Homology Modeling Workflow</text>
+<rect x="25" y="70" width="175" height="95" rx="10" fill="#EFF6FF" stroke="#006BAB" stroke-width="2"/>
+<text x="112.5" y="109.9" text-anchor="middle" dominant-baseline="middle" font-size="16" font-weight="bold" fill="#006BAB">1. Target Sequence</text>
+<text x="112.5" y="138.39999999999998" text-anchor="middle" dominant-baseline="middle" font-size="13" fill="#44546A">Query FASTA</text>
+<line x1="200" y1="117" x2="235" y2="117" stroke="#006BAB" stroke-width="2.4" marker-end="url(#arrB)"/>
+<rect x="235" y="70" width="185" height="95" rx="10" fill="#EFF6FF" stroke="#006BAB" stroke-width="2"/>
+<text x="327.5" y="109.9" text-anchor="middle" dominant-baseline="middle" font-size="16" font-weight="bold" fill="#006BAB">2. Template Search</text>
+<text x="327.5" y="138.39999999999998" text-anchor="middle" dominant-baseline="middle" font-size="13" fill="#44546A">BLAST / HHpred → PDB</text>
+<line x1="420" y1="117" x2="455" y2="117" stroke="#006BAB" stroke-width="2.4" marker-end="url(#arrB)"/>
+<rect x="455" y="70" width="185" height="95" rx="10" fill="#FFF7ED" stroke="#ED7D31" stroke-width="2"/>
+<text x="547.5" y="109.9" text-anchor="middle" dominant-baseline="middle" font-size="16" font-weight="bold" fill="#ED7D31">3. Build &amp; Loops</text>
+<text x="547.5" y="138.39999999999998" text-anchor="middle" dominant-baseline="middle" font-size="13" fill="#44546A">SWISS-MODEL / Modeller</text>
+<line x1="640" y1="117" x2="675" y2="117" stroke="#ED7D31" stroke-width="2.4" marker-end="url(#arrO)"/>
+<rect x="675" y="70" width="160" height="95" rx="10" fill="#ECFDF5" stroke="#2E7D32" stroke-width="2"/>
+<text x="755.0" y="109.9" text-anchor="middle" dominant-baseline="middle" font-size="16" font-weight="bold" fill="#2E7D32">4. Quality Check</text>
+<text x="755.0" y="138.39999999999998" text-anchor="middle" dominant-baseline="middle" font-size="13" fill="#44546A">GMQE / QMEAN / pLDDT</text>
+</svg>
