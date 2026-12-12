@@ -23,22 +23,12 @@ show up in Jupyter. Your home (`/home/jovyan`) is persistent, so you do this **o
 
 ## 2. Pick the kernel in each notebook
 
-Open a `WeekNN_Workshop_*.ipynb`, then **Kernel ▸ Change Kernel… ▸ Python (ai4strucbio)**.
-Run the first cell (**Setup — run this first**). It prints a line per package/tool/input file:
+Open any `Week01_Workshop.ipynb`–`Week07_Workshop.ipynb`, then **Kernel ▸ Change Kernel… ▸ Python (ai4strucbio)**.
+Run the first cell (**Setup**): it imports [`course_utils.py`](course_utils.py) (auto-fetched on Google Colab if opened standalone), checks packages/tools, and unpacks that week's pre-computed bundle (`data/week02.zip`–`data/week07.zip`) automatically.
 
-```
-ok       numpy              1.26.4
-MISSING  metapredict        pip install --user metapredict
-MISSING  TMalign            (command-line tool)
-input files: all 5 present
-```
-
-- `MISSING` Python package → `pip install --user <name>` in the terminal (or add it to the env).
-- `MISSING` command-line tool (`mkdssp`, `TMalign`, `mmtbx.clashscore`) → **not fatal**: each
-  notebook has an **approximate built-in fallback** and says so in its output. For publication-grade
-  numbers use the web servers (MolProbity, TM-align) named in the relevant step.
-- `input files MISSING` → you don't have the instructor's pre-computed bundle for that week in the
-  working directory. Download it and re-run.
+- `MISSING` Python package → verify you selected **Python (ai4strucbio)** (or run the printed `%pip install ...` command).
+- `CLI tools: ...=fallback` (`mkdssp`, `TMalign`, `mmtbx.clashscore`) → **not fatal**: each notebook has a built-in Python fallback (`tmtools` or Kabsch for TM-align, PDB header fallback for DSSP, heavy-atom fallback for clashes).
+- **Google Colab fallback:** every notebook can also be opened directly in Google Colab — `course_utils.py` and the matching `week02.zip`–`week07.zip` download automatically and lightweight missing packages (`biopython`, `biotite`, `rdkit`, `MDAnalysis`) install cleanly.
 
 ## 3. If you cannot build a new kernel
 

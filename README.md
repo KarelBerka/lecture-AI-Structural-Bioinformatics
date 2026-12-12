@@ -28,9 +28,10 @@ A 7-week project-driven course (**90-minute lecture + 90-minute workshop per wee
 - **Full syllabus:** [`labs/Syllabus.md`](labs/Syllabus.md)
 - **Week 1 target shortlist:** [`labs/shortlist.md`](labs/shortlist.md)
 - **MetaCentrum JupyterHub & Conda setup:** [`labs/SETUP_MetaCentrum.md`](labs/SETUP_MetaCentrum.md) · [`labs/environment.yml`](labs/environment.yml)
+- **Shared workshop helpers:** [`labs/course_utils.py`](labs/course_utils.py) (environment check, bundle unpacking, Mol\* 3D viewer, AF3/ESMFold/TM-align helpers — keeps every notebook concise).
 - **Pre-computed inputs guide:** [`labs/PRECOMPUTED_INPUTS.md`](labs/PRECOMPUTED_INPUTS.md)
-  - **Weeks 2–3 (1-click Colab ready):** compact data bundles [`labs/data/week02.zip`](labs/data/week02.zip) and [`labs/data/week03.zip`](labs/data/week03.zip) are downloaded automatically by Step 0 inside `Week02_Workshop.ipynb` and `Week03_Workshop.ipynb` when running in Google Colab (or unpacked directly from `labs/data/` locally).
-  - **Weeks 4–7:** larger pre-computed bundles (RFdiffusion, ProteinMPNN, docking, MD trajectories) are generated prior to each run using `week04_precompute.py`–`week06_precompute.py` in [`labs/data/`](labs/data/) and distributed via the course LMS or GitHub Releases.
+  - **Weeks 2–7 (ready on MetaCentrum & 1-click Colab):** compact pre-computed data bundles [`week02.zip`](labs/data/week02.zip)–[`week07.zip`](labs/data/week07.zip) are unpacked automatically by the Setup cell in every notebook (found locally in `labs/data/` on MetaCentrum or downloaded automatically from GitHub in Google Colab).
+  - **Regenerating bundles on your own target:** use `week03_precompute.py`–`week07_precompute.py` in [`labs/data/`](labs/data/).
 - **7-week vs. 10-week scope notes:** [`labs/CUT_LOG.md`](labs/CUT_LOG.md)
 
 ## Reading List & Citations
